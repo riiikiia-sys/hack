@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">injector 3SBY</string>
+    <string name="main_subtitle">أداة الحقن العائمة — Android 12 (API 31+)</string>
+
+    <string name="label_overlay_permission">1. صلاحية الظهور فوق التطبيقات (SYSTEM_ALERT_WINDOW)</string>
+    <string name="status_overlay_granted">ممنوحة — يمكنك تشغيل الفقاعة العائمة</string>
+    <string name="status_overlay_missing">غير ممنوحة — يجب تفعيلها للظهور فوق التطبيقات</string>
+    <string name="action_grant_overlay">منح صلاحية الظهور</string>
+
+    <string name="label_storage_permission">2. صلاحية الوصول للتخزين (Android 12 Scoped Storage)</string>
+    <string name="status_storage_granted">صلاحية كل الملفات مفعلة</string>
+    <string name="status_storage_restricted">غير مفعلة — قد يقيد Android 12 الوصول لمسار Android/data</string>
+    <string name="scoped_storage_note">ملاحظة: في Android 12 يمنع النظام الكتابة المباشرة داخل Android/data لتطبيق آخر ما لم تتوفر صلاحية خاصة أو مسار متاح.</string>
+    <string name="action_open_storage_settings">فتح إعدادات الوصول للملفات</string>
+
+    <string name="label_asset_check">3. فحص الملف داخل مجلد assets</string>
+    <string name="status_asset_found">تم العثور على الملف: %1$s</string>
+    <string name="status_asset_missing">الملف غير موجود داخل app/src/main/assets/: %1$s</string>
+    <string name="label_target_path">مسار الحقن المستهدف:</string>
+
+    <string name="action_start_overlay">تشغيل الفقاعة العائمة</string>
+    <string name="action_activate">تفعيل</string>
+    <string name="action_deactivate">إلغاء التفعيل</string>
+    <string name="action_collapse_menu">إخفاء</string>
+    <string name="action_hide_bubble">إخفاء الفقاعة</string>
+    <string name="action_show_bubble">إظهار الفقاعة</string>
+    <string name="action_exit_completely">خروج نهائي</string>
+
+    <string name="overlay_menu_title">injector 3SBY</string>
+    <string name="cd_floating_bubble">الفقاعة العائمة</string>
+
+    <string name="status_ready">جاهز. اختر "تفعيل" أو "إلغاء التفعيل".</string>
+    <string name="status_injecting">جاري حقن ملف %1$s...</string>
+    <string name="status_inject_success">تم %1$s بنجاح (%2$d بايت).</string>
+    <string name="status_inject_replaced">تم %1$s: حذف القديم وحقن الجديد (%2$d بايت).</string>
+    <string name="status_inject_asset_missing">خطأ (%1$s): الملف غير موجود في assets/%2$s</string>
+    <string name="status_inject_io_error">فشل النسخ: %1$s</string>
+
+    <string name="toast_overlay_required">يرجى منح صلاحية الظهور فوق التطبيقات أولاً.</string>
+    <string name="toast_all_files_prompt">يرجى تفعيل صلاحية الوصول لكل الملفات للتطبيق injector 3SBY.</string>
+    <string name="toast_miui_popup_hint">في MIUI: فعّل الظهور في الخلفية (Afficher en arrière-plan) والبدء التلقائي.</string>
+    <string name="toast_saf_pick_folder">اضغط (استخدام هذا المجلد / Utiliser ce dossier) لمنح الوصول لمجلد اللعبة.</string>
+    <string name="toast_saf_cancelled">لم يتم اختيار مجلد بيانات اللعبة.</string>
+    <string name="toast_overlay_started">تم تشغيل الفقاعة العائمة.</string>
+    <string name="toast_floating_hidden">تم إخفاء الفقاعة. يمكنك إظهارها من الإشعار.</string>
+
+    <string name="notification_channel_name">خدمة الفقاعة العائمة</string>
+    <string name="notification_channel_desc">تبقي خدمة الحقن العائمة نشطة فوق التطبيقات</string>
+    <string name="notification_running_text">الفقاعة العائمة نشطة في الخلفية</string>
+</resources>

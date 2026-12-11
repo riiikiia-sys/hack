@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="app_background">#F8FAFC</color>
+    <color name="text_primary">#0F172A</color>
+    <color name="text_secondary">#475569</color>
+
+    <color name="accent_primary">#2563EB</color>
+
+    <color name="overlay_surface">#0F172A</color>
+    <color name="overlay_divider">#334155</color>
+    <color name="overlay_text_primary">#F8FAFC</color>
+    <color name="overlay_text_muted">#94A3B8</color>
+
+    <color name="status_success">#16A34A</color>
+    <color name="status_warning">#D97706</color>
+    <color name="status_error">#DC2626</color>
+    <color name="status_error_light">#FCA5A5</color>
+</resources>
